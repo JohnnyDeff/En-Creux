@@ -3,7 +3,7 @@ status: published
 episodeNumber: "006"
 title: "Akira — Derrière la même porte"
 subtitle: "Katsuhiro Ōtomo"
-description: "Derrière la même porte, Tetsuo trouve un enfant vivant dans le manga et des restes dans le film. Ce détail rend visible la manière dont Ōtomo retravaille sa propre œuvre. Spoilers intégraux."
+description: "Quand Ōtomo adapte Akira au cinéma, le manga est encore inachevé. Dans une chambre sous Neo-Tokyo, il revient pourtant sur une décision déjà prise. Spoilers sur le manga et le film."
 cardDescription: "Pour le film, Ōtomo revient à un embranchement déjà franchi et prend une autre route. La chambre d’Akira rend cette réécriture visible. Spoilers manga et film."
 themes:
   - bande-dessinee
@@ -333,7 +333,7 @@ Nous ne savons pas pourquoi Ōtomo a choisi précisément cette solution.
 
 Plus exactement : **nous n’avons pas trouvé cette explication dans les sources que nous avons consultées.**
 
-Mais nous savons ce qu’il cherchait plus largement : ne pas simplement animer le manga, construire un monde cinématographique distinct, travailler dans un format d’environ deux heures et beaucoup centrer le récit sur Kaneda et Tetsuo.
+Mais nous savons ce qu’il cherchait plus largement : ne pas simplement animer le manga, construire un monde cinématographique distinct, travailler dans un format d’environ deux heures et centrer davantage le récit sur Kaneda et Tetsuo.
 
 La chambre ne prouve donc pas une intention secrète.
 

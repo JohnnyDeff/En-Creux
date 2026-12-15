@@ -2,7 +2,7 @@
 title: "Appareil documentaire — The Thing"
 ---
 
-## Le film comme source primaire
+### Le film comme source primaire
 
 **John Carpenter, *The Thing*, 1982.**
 
@@ -14,7 +14,7 @@ Le film montre avant cette séquence l’arrivée sur Terre d’un objet extrate
 
 **Statut : observation directe pour la chronologie de la scène ; identification de Bennings corroborée par une source secondaire.**
 
-## Norbert Weisser et l’apprentissage du norvégien
+### Norbert Weisser et l’apprentissage du norvégien
 
 **Josh Weiss — “A Definitive Oral History of John Carpenter’s The Thing”, SYFY Wire.**\
 Publié le 11 octobre 2023 ; mis à jour le 23 septembre 2024.\
@@ -28,7 +28,7 @@ Il s’agit d’un témoignage direct de l’acteur recueilli plusieurs décenni
 
 **Statut : témoignage direct rapporté ; confiance élevée sur ce que Weisser déclare, sans validation indépendante de ses souvenirs.**
 
-## Le sens de l’avertissement
+### Le sens de l’avertissement
 
 Les traductions anglaises publiées consultées ne donnent pas toutes exactement les mêmes formulations. SYFY et Filmsite s’accordent cependant sur la fonction générale de la réplique : le survivant tente d’avertir les Américains à propos du chien et de leur faire comprendre qu’il n’est pas ce qu’il paraît être.
 
@@ -38,7 +38,7 @@ La note ne retient donc aucune transcription ni traduction littérale comme text
 
 **Statut : sens général rapporté par les traductions publiées consultées ; non vérifié par une source linguistique indépendante.**
 
-## Bennings et la riposte américaine
+### Bennings et la riposte américaine
 
 **Tim Dirks — *The Thing (1982)*, Filmsite.**
 
@@ -52,7 +52,7 @@ Filmsite diverge cependant d’autres sources sur l’attribution précise des r
 
 **Statut : source secondaire, utilisée notamment pour l’identification de Bennings.**
 
-## Sous-titres
+### Sous-titres
 
 L’édition 4K UHD examinée par l’auteur a été regardée en version originale sous-titrée en français.
 
@@ -62,7 +62,7 @@ Ce constat vaut uniquement pour cette édition et ce mode de lecture. Il n’est
 
 **Statut : observation directe.**
 
-## Limite retenue
+### Limite retenue
 
 Cette note ne cherche pas à établir une transcription linguistique définitive du norvégien prononcé dans le film.
 

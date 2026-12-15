@@ -47,6 +47,28 @@ async function build() {
 }
 try {
   const baselinePages = await build();
+  const publications = [
+    'notes/tapisserie-de-bayeux', 'dossiers/lire-sans-ouvrir', 'notes/street-fighter-ii',
+    'notes/the-thing', 'dossiers/blast', 'dossiers/akira', 'notes/le-temps-des-cerises',
+  ];
+  for (const [index, path] of publications.entries()) {
+    const html = baselinePages.get(path + '/index.html');
+    assert.ok(html, path);
+    const number = String(index + 1).padStart(3, '0');
+    assert.ok(html.includes(`<span>${number}</span>`), path);
+    assert.equal(html.match(/<h2 id="verification-title"/g)?.length, 1, path);
+    const sources = html.match(/<div class="verification-content">([\s\S]*?)<\/aside>/)?.[1];
+    assert.ok(sources, path);
+    assert.doesNotMatch(sources, /<h[12]\b/i, path);
+    assert.match(sources, /<h3\b/i, path);
+  }
+  const akira = baselinePages.get('dossiers/akira/index.html');
+  const warning = akira.indexOf('Avertissement');
+  assert.ok(warning > 0);
+  assert.doesNotMatch(akira.slice(0, warning), /enfant vivant|restes|fragments humains/i);
+  assert.match(baselinePages.get('dossiers/lire-sans-ouvrir/index.html'),
+    /<title>Les papyrus d’Herculanum — Lire sans ouvrir \| EN CREUX<\/title>/);
+  assert.ok(baselinePages.get('notes/tapisserie-de-bayeux/index.html').includes('datetime="2026-12-15"'));
   for (const [collection, suffix, status] of [['notes', 'note', 'status: draft\n'], ['dossiers', 'dossier', 'status: draft\n'], ['notes', 'implicit', ''], ['notes', 'alias', 'slug: street-fighter-ii\npublishDate: 2026-09-23\n']]) {
     const id = token + '-' + suffix;
     const file = join(root, 'src/content', collection, id + '.md');

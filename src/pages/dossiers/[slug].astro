@@ -10,13 +10,17 @@ export async function getStaticPaths() {
 }
 
 const { dossier } = Astro.props;
+const { title, subtitle } = dossier.data;
+const normalizeTitle = (value: string) => value.replaceAll("'", "’").trim().toLowerCase();
+const hasSubtitle = title.split(' — ').some((part: string) => normalizeTitle(part) === normalizeTitle(subtitle));
+const fullTitle = hasSubtitle ? title : [title, subtitle].filter(Boolean).join(' — ');
 const { Content } = await render(dossier);
 const verification = await getEntry('verifications', dossier.id);
 const Verification = verification ? (await render(verification)).Content : null;
 ---
 <MainLayout
   title={dossier.data.title}
-  fullTitle={`${dossier.data.title} — ${dossier.data.subtitle} | EN CREUX`}
+  fullTitle={`${fullTitle} | EN CREUX`}
   description={dossier.data.description}
 >
   <article class="article-page dossier-page">

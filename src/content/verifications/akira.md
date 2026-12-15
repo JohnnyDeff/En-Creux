@@ -2,7 +2,7 @@
 title: "Sources — Akira"
 ---
 
-## Sources
+<span id="sources"></span>
 
 ### Les deux œuvres
 
