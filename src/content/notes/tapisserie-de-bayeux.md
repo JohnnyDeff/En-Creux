@@ -8,30 +8,33 @@ title: "La tapisserie de Bayeux, ou l'art de faire dire trois choses différente
 episodeNumber: "001"
 category: "Culture"
 publishDate: 2026-09-10
+updatedDate: 2026-12-15
 description: "Une broderie vieille de mille ans, trois pouvoirs qui cherchent à lui faire raconter leur propre histoire."
 ---
 
 ## Ce qu'est réellement la tapisserie de Bayeux
 
-Commençons par une précision qui surprend souvent : la tapisserie de Bayeux n'est pas une tapisserie. Une vraie tapisserie est tissée sur un métier ; celle-ci est une broderie — des fils de laine teints cousus à l'aiguille sur neuf panneaux de lin assemblés bout à bout. L'appellation s'est simplement imposée par l'usage, il y a des siècles, et personne n'a jamais cherché à la corriger.
+Commençons par une précision qui surprend souvent : la tapisserie de Bayeux n'est pas une tapisserie. Une vraie tapisserie est tissée sur un métier ; celle-ci est une broderie — des fils de laine teints cousus à l'aiguille sur neuf panneaux de lin assemblés bout à bout. L'appellation s'est simplement imposée par l'usage.
 
-L'objet est immense : environ 70 mètres de long (certaines sources parlent de 68,38 mètres précisément) pour une cinquantaine de centimètres de haut, brodé de 58 scènes, plus de 600 personnages et environ 200 chevaux. Il raconte, dans l'ordre chronologique et presque comme une bande dessinée avant l'heure, les événements qui ont mené à la bataille d'Hastings en 1066 : le duc Guillaume de Normandie traverse la Manche, affronte le roi anglo-saxon Harold, le tue d'une flèche dans l'œil selon la légende, et devient roi d'Angleterre sous le nom de Guillaume le Conquérant. C'est un basculement fondateur de l'histoire anglaise — aucune autre date n'est aussi célèbre dans le récit national britannique que 1066.
+L'objet est immense : environ 70 mètres de long (certaines sources parlent de 68,38 mètres précisément) pour une cinquantaine de centimètres de haut, brodé de 58 scènes, plus de 600 personnages et environ 200 chevaux. Il raconte, dans l'ordre chronologique et presque comme une bande dessinée avant l'heure, les événements qui ont mené à la bataille d'Hastings en 1066 : le duc Guillaume de Normandie traverse la Manche, affronte l'armée du roi anglo-saxon Harold et remporte la bataille. Harold y trouve la mort. Guillaume devient roi d'Angleterre sous le nom de Guillaume le Conquérant.
 
-On date généralement sa fabrication des années 1070, très peu de temps après les événements qu'elle représente. On ignore avec certitude qui l'a brodée : la légende populaire l'attribue à la reine Mathilde, épouse de Guillaume, mais les historiens contemporains jugent cette attribution peu fiable — elle daterait surtout d'un engouement du XIXe siècle. L'hypothèse la plus solide aujourd'hui est qu'elle ait été commandée par Odon de Bayeux, demi-frère de Guillaume et évêque de la ville, et probablement brodée par des artisanes anglaises, dans un atelier du sud de l'Angleterre — ce qui signifie qu'un objet aujourd'hui perçu comme un symbole français a très probablement été fabriqué... par des mains anglaises, pour un commanditaire normand. Sa toute première mention écrite connue date d'un inventaire de la cathédrale de Bayeux en 1476, qui la décrit comme une tenture "très longue et étroite" servant à décorer la nef pendant la fête des Reliques.
+On date généralement sa fabrication des années 1070, très peu de temps après les événements qu'elle représente. On ignore avec certitude qui l'a brodée : la légende populaire l'attribue à la reine Mathilde, épouse de Guillaume, mais les historiens contemporains jugent cette attribution peu fiable — elle daterait surtout d'un engouement du XIXe siècle. L'hypothèse la plus solide aujourd'hui est qu'elle ait été commandée par Odon de Bayeux, demi-frère de Guillaume et évêque de la ville, et probablement brodée par des artisanes anglaises, dans un atelier du sud de l'Angleterre — ce qui signifie qu'un objet aujourd'hui perçu comme un symbole français a très probablement été fabriqué... par des mains anglaises, pour un commanditaire normand.
+
+Sa première mention écrite connue date d'un inventaire de la cathédrale de Bayeux en 1476, qui la décrit comme une tenture "très longue et étroite" servant à décorer la nef pendant la fête des Reliques.
 
 Elle a même failli disparaître : pendant la Révolution française, elle sert un temps à recouvrir un chariot militaire, avant qu'un avocat local ne la sauve et ne la confie aux autorités de la ville pour la mettre en sécurité.
 
 Voilà pour l'objet. Reste la question qui nous intéresse vraiment : pourquoi cette broderie vieille de mille ans continue-t-elle, aujourd'hui encore, à provoquer des tractations diplomatiques au plus haut niveau entre deux États ?
 
-## Depuis aujourd'hui : un retour sans précédent
+<h2 id="depuis-aujourdhui--un-retour-sans-précédent">Londres, septembre 2026</h2>
 
 Depuis le 10 septembre 2026, la tapisserie de Bayeux est exposée au British Museum de Londres — jusqu'au 11 juillet 2027, le temps que son musée d'origine, en Normandie, termine ses travaux de rénovation. L'événement, célébré comme historique par l'institution britannique elle-même, tient en une phrase : c'est la première fois que cette broderie se trouve sur le sol britannique depuis sa fabrication, il y a près de mille ans. Emmanuel Macron et le roi Charles III l'ont découverte ensemble en avant-première le 2 septembre. En retour, le British Museum envoie en France des trésors représentant les quatre nations du Royaume-Uni, dont le trésor funéraire de Sutton Hoo.
 
-Mais dire que la tapisserie "n'avait jamais quitté la France" serait inexact. En près de mille ans d'existence, elle n'a en réalité quitté Bayeux que deux fois — et les deux épisodes racontent, chacun à sa manière, la même histoire : un objet créé pour glorifier une conquête devient, siècle après siècle, un instrument que différents pouvoirs cherchent à s'approprier pour leurs propres fins.
+Avant le prêt à Londres, la broderie avait déjà pris deux fois le chemin de Paris, en 1803 et en 1944. Les deux voyages se sont déroulés en France. D’un voyage à l’autre, les pouvoirs qui s’intéressent à la broderie ne lisent pas la même histoire dans ses scènes.
 
 ## 1803 : Napoléon et l'invasion qui n'a jamais eu lieu
 
-Le 15 novembre 1803, le ministre de l'Intérieur demande, via le préfet du Calvados, que la tapisserie soit envoyée à Paris. Elle y est exposée du 6 décembre 1803 au 18 février 1804, dans la galerie Apollon du Musée Napoléon — l'actuel Louvre. Le contexte n'est pas anodin : Napoléon prépare alors, depuis le camp de Boulogne, une invasion de l'Angleterre. La tapisserie, qui raconte la réussite d'une précédente traversée de la Manche par un conquérant normand, offre un parallèle de propagande difficile à ignorer. Napoléon aurait dit à ses troupes que cette broderie rappelait "l'un des plus grands moments de l'histoire de France". L'invasion n'aura finalement jamais lieu — la marine britannique, renforcée, dissuade le projet — mais l'exposition parisienne relance un engouement pour l'objet, jusqu'à inspirer une pièce de théâtre sur la reine Mathilde.
+Le 15 novembre 1803, le ministre de l'Intérieur demande, via le préfet du Calvados, que la tapisserie soit envoyée à Paris. Elle y est exposée du 6 décembre 1803 au 18 février 1804, dans la galerie Apollon du Musée Napoléon — l'actuel Louvre. Le contexte n'est pas anodin : Napoléon prépare alors, depuis le camp de Boulogne, une invasion de l'Angleterre. La tapisserie, qui raconte la réussite d'une précédente traversée de la Manche par un conquérant normand, offre un parallèle de propagande difficile à ignorer. L'invasion n'aura finalement jamais lieu — la marine britannique, renforcée, dissuade le projet — mais l'exposition parisienne relance un engouement pour l'objet, jusqu'à inspirer une pièce de théâtre sur la reine Mathilde.
 
 ## 1944 : l'Occupation et la convoitise inachevée
 
@@ -39,7 +42,7 @@ Mise à l'abri dès 1939 par les autorités françaises, la tapisserie est dépl
 
 Cette instruction est notamment attestée par un message intercepté à Bletchley Park le 18 août 1944, cité par le Financial Times parmi des documents des National Archives britanniques rendus publics en 2017. Elle est donc solidement établie. En revanche, la destination précise — souvent présentée comme Berlin — et les détails opérationnels du projet restent à documenter directement à partir de la pièce d'archive.
 
-## Aujourd'hui : la réconciliation
+<h2 id="aujourdhui--la-réconciliation">2026, le récit de la réconciliation</h2>
 
 Deux siècles après Napoléon, huit décennies après l'Occupation, la même broderie sert un tout autre projet : symboliser, lors d'un prêt sans précédent entre la France et le Royaume-Uni, une histoire commune plutôt qu'une rivalité.
 

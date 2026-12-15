@@ -2,7 +2,7 @@
 title: "Sources — Blast"
 ---
 
-## Sources
+<span id="sources"></span>
 
 ### Les quatre albums
 

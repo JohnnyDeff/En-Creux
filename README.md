@@ -27,4 +27,4 @@ npm run build
 
 ## Publication
 
-Le dépôt peut rester connecté à Netlify comme actuellement. Aucun réglage Netlify spécifique n'est requis par cette architecture.
+Le site [EN CREUX](https://www.encreux.fr/) est hébergé sur Cloudflare Pages. La branche de production est `main`. Voir le [guide de publication](docs/PUBLICATION.md) pour les tests, les dates et les corrections.

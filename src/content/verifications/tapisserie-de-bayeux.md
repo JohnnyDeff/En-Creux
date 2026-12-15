@@ -60,4 +60,5 @@ title: "Appareil documentaire — La tapisserie de Bayeux"
 <ul>
   <li>Publication initiale de la Note : 10 septembre 2026.</li>
   <li>Mise à jour du 20 septembre 2026 : ajout du contrepoint sur la conservation, création de l’appareil documentaire et rectification de la formulation relative à l’ordre de Himmler.</li>
+  <li>15 décembre 2026 — Distinction entre les transferts à Paris et le prêt à Londres, précision sur la mort d’Harold et retrait d’une citation attribuée à Napoléon faute de source précise.</li>
 </ul>
